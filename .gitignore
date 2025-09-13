@@ -1,0 +1,5 @@
+# Exclude processed files
+data/processed_files.json
+
+# Exclude Chroma store
+chroma_store/
